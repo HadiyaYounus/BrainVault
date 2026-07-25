@@ -1,0 +1,462 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript Scope and Lexical Environment",
+    "category": "JavaScript",
+    "priority": "High",
+    "content": "Scope defines where variables can be accessed in JavaScript. Lexical scope means functions access variables according to where they are created.",
+    "details": [
+      "Global scope variables are available throughout the program.",
+      "Function scope variables exist inside functions.",
+      "let and const provide block scope.",
+      "Closures remember their lexical environment."
+    ],
+    "keyPoints": [
+      "var has function scope",
+      "let and const have block scope",
+      "Nested functions can access outer variables"
+    ],
+    "example": "function outer(){ let value=10; function inner(){ console.log(value); }}",
+    "tags": [
+      "JavaScript",
+      "Scope",
+      "Closures"
+    ]
+  },
+
+  {
+    "id": 2,
+    "title": "React Component Architecture",
+    "category": "React",
+    "priority": "High",
+    "content": "React applications are created using reusable components. Component architecture helps developers build scalable interfaces.",
+    "details": [
+      "Components represent UI parts.",
+      "Props transfer data between components.",
+      "Reusable components reduce duplicate code.",
+      "Small components are easier to maintain."
+    ],
+    "keyPoints": [
+      "Components are reusable",
+      "Props pass data",
+      "Good structure improves scalability"
+    ],
+    "example": "Navbar + Card + Footer = Complete UI",
+    "tags": [
+      "React",
+      "Components",
+      "Frontend"
+    ]
+  },
+
+  {
+    "id": 3,
+    "title": "Python Object Oriented Programming",
+    "category": "Python",
+    "priority": "High",
+    "content": "Object Oriented Programming is based on classes and objects. Python uses OOP to organize and reuse code.",
+    "details": [
+      "Class is a blueprint for objects.",
+      "Objects are instances of classes.",
+      "Inheritance allows code reuse.",
+      "Encapsulation protects data.",
+      "Polymorphism allows different behaviors."
+    ],
+    "keyPoints": [
+      "Class creates objects",
+      "OOP improves maintainability",
+      "Python supports OOP concepts"
+    ],
+    "example": "class Student: pass",
+    "tags": [
+      "Python",
+      "OOP",
+      "Programming"
+    ]
+  },
+
+  {
+    "id": 4,
+    "title": "REST API Fundamentals",
+    "category": "Backend",
+    "priority": "High",
+    "content": "REST API allows communication between frontend and backend applications using HTTP methods.",
+    "details": [
+      "GET retrieves data.",
+      "POST creates new data.",
+      "PUT updates existing data.",
+      "DELETE removes data.",
+      "JSON is commonly used for communication."
+    ],
+    "keyPoints": [
+      "API connects client and server",
+      "HTTP methods perform actions",
+      "JSON transfers data"
+    ],
+    "example": "React → Axios → Express API → Response",
+    "tags": [
+      "API",
+      "Backend",
+      "HTTP"
+    ]
+  },
+
+  {
+    "id": 5,
+    "title": "HTML Document Structure",
+    "category": "Frontend",
+    "priority": "Medium",
+    "content": "HTML creates the structure of web pages using different elements and tags.",
+    "details": [
+      "DOCTYPE defines HTML document type.",
+      "Head contains metadata.",
+      "Body contains visible content.",
+      "Semantic tags improve accessibility."
+    ],
+    "keyPoints": [
+      "HTML creates webpage structure",
+      "Tags define elements",
+      "Semantic HTML improves SEO"
+    ],
+    "example": "<h1>Hello World</h1>",
+    "tags": [
+      "HTML",
+      "Frontend",
+      "Web"
+    ]
+  }
+  ,
+
+{
+  "id": 6,
+  "title": "CSS Flexbox Layout",
+  "category": "CSS",
+  "priority": "Medium",
+  "content": "Flexbox is a CSS layout system used to create flexible and responsive page layouts.",
+  "details": [
+    "display:flex activates flexbox.",
+    "justify-content controls horizontal alignment.",
+    "align-items controls vertical alignment.",
+    "flex-direction controls row or column layout."
+  ],
+  "keyPoints": [
+    "Flexbox creates responsive layouts",
+    "Alignment becomes easier",
+    "Useful for UI components"
+  ],
+  "example": "display:flex; justify-content:center;",
+  "tags": [
+    "CSS",
+    "Flexbox",
+    "Responsive"
+  ]
+},
+
+{
+  "id": 7,
+  "title": "Git and GitHub Basics",
+  "category": "Tools",
+  "priority": "High",
+  "content": "Git is a version control system used to track code changes and GitHub is a platform to store repositories online.",
+  "details": [
+    "Repository stores project files.",
+    "Commit saves a snapshot of changes.",
+    "Branch allows separate development.",
+    "Push uploads code to GitHub.",
+    "Pull downloads remote changes."
+  ],
+  "keyPoints": [
+    "Git tracks history",
+    "GitHub hosts projects",
+    "Commits save changes"
+  ],
+  "example": "git add . → git commit → git push",
+  "tags": [
+    "Git",
+    "GitHub",
+    "Version Control"
+  ]
+},
+
+{
+  "id": 8,
+  "title": "Database Normalization",
+  "category": "Database",
+  "priority": "High",
+  "content": "Database normalization organizes data by reducing duplication and improving consistency.",
+  "details": [
+    "Large tables are divided into smaller tables.",
+    "Primary keys identify records.",
+    "Foreign keys create relationships.",
+    "Normalization improves database management."
+  ],
+  "keyPoints": [
+    "Reduces duplicate data",
+    "Improves consistency",
+    "Creates organized structures"
+  ],
+  "example": "Users Table connected with Orders Table",
+  "tags": [
+    "Database",
+    "SQL",
+    "Normalization"
+  ]
+},
+
+{
+  "id": 9,
+  "title": "Node.js Runtime Environment",
+  "category": "Backend",
+  "priority": "High",
+  "content": "Node.js allows JavaScript to run outside the browser and is used for backend development.",
+  "details": [
+    "Node.js uses the V8 JavaScript engine.",
+    "It creates server-side applications.",
+    "It supports asynchronous programming.",
+    "npm manages project packages."
+  ],
+  "keyPoints": [
+    "JavaScript runs on server",
+    "Node.js is event-driven",
+    "npm manages dependencies"
+  ],
+  "example": "node server.js",
+  "tags": [
+    "Node.js",
+    "Backend",
+    "Server"
+  ]
+},
+
+{
+  "id": 10,
+  "title": "Express.js Framework",
+  "category": "Backend",
+  "priority": "High",
+  "content": "Express.js is a Node.js framework used for creating servers and REST APIs.",
+  "details": [
+    "Express handles routes.",
+    "Middleware processes requests.",
+    "APIs are created easily.",
+    "It works with databases."
+  ],
+  "keyPoints": [
+    "Express simplifies backend",
+    "Routes handle requests",
+    "Middleware adds functionality"
+  ],
+  "example": "app.get('/notes',(req,res)=>res.json(notes));",
+  "tags": [
+    "Express",
+    "Node.js",
+    "API"
+  ]
+}
+,
+
+{
+  "id": 11,
+  "title": "Authentication and Authorization",
+  "category": "Security",
+  "priority": "High",
+  "content": "Authentication verifies user identity while authorization controls what actions a user can perform.",
+  "details": [
+    "Authentication happens during login.",
+    "Passwords should be stored securely.",
+    "Tokens can maintain user sessions.",
+    "Authorization manages permissions.",
+    "Roles control access levels."
+  ],
+  "keyPoints": [
+    "Authentication verifies identity",
+    "Authorization controls access",
+    "Security protects user data"
+  ],
+  "example": "Login → Verify User → Token → Dashboard",
+  "tags": [
+    "Security",
+    "Authentication",
+    "Authorization"
+  ]
+},
+
+{
+  "id": 12,
+  "title": "Computer Networks Basics",
+  "category": "Computer Science",
+  "priority": "Medium",
+  "content": "Computer networks allow devices to communicate and share information using different protocols.",
+  "details": [
+    "LAN connects devices in small areas.",
+    "WAN connects networks over large distances.",
+    "IP addresses identify devices.",
+    "Protocols define communication rules.",
+    "HTTP and HTTPS are web protocols."
+  ],
+  "keyPoints": [
+    "Networks connect devices",
+    "Protocols control communication",
+    "IP identifies devices"
+  ],
+  "example": "Client → Internet → Server",
+  "tags": [
+    "Networking",
+    "Protocols",
+    "Computer Science"
+  ]
+},
+
+{
+  "id": 13,
+  "title": "Data Structures Fundamentals",
+  "category": "Computer Science",
+  "priority": "High",
+  "content": "Data structures organize data so programs can perform operations efficiently.",
+  "details": [
+    "Arrays store collections of values.",
+    "Stacks follow Last In First Out.",
+    "Queues follow First In First Out.",
+    "Trees represent hierarchy.",
+    "Graphs represent connections."
+  ],
+  "keyPoints": [
+    "Data structures improve problem solving",
+    "Different structures solve different problems",
+    "Efficiency depends on selection"
+  ],
+  "example": "Browser history uses Stack",
+  "tags": [
+    "DSA",
+    "Algorithms",
+    "Programming"
+  ]
+},
+
+{
+  "id": 14,
+  "title": "Tailwind CSS Utility Framework",
+  "category": "Frontend",
+  "priority": "Medium",
+  "content": "Tailwind CSS is a utility-first framework that helps developers build modern responsive interfaces quickly.",
+  "details": [
+    "Uses predefined utility classes.",
+    "Provides responsive breakpoints.",
+    "Maintains consistent design.",
+    "Speeds up UI development."
+  ],
+  "keyPoints": [
+    "Utility-first CSS",
+    "Fast development",
+    "Responsive support"
+  ],
+  "example": "className='flex p-4 rounded-lg'",
+  "tags": [
+    "Tailwind",
+    "CSS",
+    "UI"
+  ]
+},
+
+{
+  "id": 15,
+  "title": "Redux Toolkit State Management",
+  "category": "React",
+  "priority": "High",
+  "content": "Redux Toolkit manages global state in React applications using a centralized store.",
+  "details": [
+    "Store contains application state.",
+    "Actions describe changes.",
+    "Reducers update state.",
+    "useDispatch sends actions.",
+    "useSelector reads state."
+  ],
+  "keyPoints": [
+    "Centralized state",
+    "Predictable data flow",
+    "Useful for large apps"
+  ],
+  "example": "dispatch(addNote())",
+  "tags": [
+    "Redux",
+    "React",
+    "State Management"
+  ]
+},
+
+{
+  "id": 16,
+  "title": "Software Development Life Cycle",
+  "category": "Software Engineering",
+  "priority": "Medium",
+  "content": "SDLC describes the complete process of developing software from planning to maintenance.",
+  "details": [
+    "Planning defines requirements.",
+    "Design creates structure.",
+    "Development writes code.",
+    "Testing finds bugs.",
+    "Deployment releases software.",
+    "Maintenance improves software."
+  ],
+  "keyPoints": [
+    "Organized development process",
+    "Testing improves quality",
+    "Maintenance keeps software updated"
+  ],
+  "example": "Plan → Design → Develop → Test → Deploy",
+  "tags": [
+    "SDLC",
+    "Engineering",
+    "Software"
+  ]
+},
+
+{
+  "id": 17,
+  "title": "Software Testing Fundamentals",
+  "category": "Software Engineering",
+  "priority": "Medium",
+  "content": "Software testing checks whether an application works correctly and meets requirements.",
+  "details": [
+    "Unit testing checks small parts.",
+    "Integration testing checks modules together.",
+    "System testing checks complete applications.",
+    "Automated testing saves time."
+  ],
+  "keyPoints": [
+    "Testing improves reliability",
+    "Finds bugs early",
+    "Improves quality"
+  ],
+  "example": "Code → Test → Fix → Release",
+  "tags": [
+    "Testing",
+    "QA",
+    "Software"
+  ]
+},
+
+{
+  "id": 18,
+  "title": "Web Deployment Basics",
+  "category": "Deployment",
+  "priority": "High",
+  "content": "Deployment is the process of making an application available online for users.",
+  "details": [
+    "Build creates production files.",
+    "Hosting makes applications accessible.",
+    "Environment variables store settings.",
+    "Continuous deployment automates releases."
+  ],
+  "keyPoints": [
+    "Deployment publishes applications",
+    "Hosting connects users",
+    "Production needs configuration"
+  ],
+  "example": "GitHub → Build → Vercel → Live Website",
+  "tags": [
+    "Deployment",
+    "Vercel",
+    "Production"
+  ]
+}
+]
