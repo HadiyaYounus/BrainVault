@@ -1,16 +1,102 @@
-# React + Vite
+# 🧠 BrainVault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern knowledge management platform built with **React + Vite + Tailwind CSS**.
+BrainVault helps users organize, explore, and save useful notes and learning resources in a simple and clean interface.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* 🏠 Modern homepage design
+* 📚 Browse learning notes and resources
+* 🔍 Search notes easily
+* 🗂️ Organized content categories
+* ⭐ Save important resources
+* 📱 Fully responsive UI
+* 🚦 Smooth navigation using React Router
+* ❌ Custom 404 page
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Frontend:** React.js
+* **Build Tool:** Vite
+* **Styling:** Tailwind CSS
+* **Routing:** React Router DOM
+* **Data Storage:** JSON files + Local Storage
+* **Language:** JavaScript
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+BrainVault/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   ├── NoteCard.jsx
+│   │   └── SearchBar.jsx
+│   │
+│   ├── data/
+│   │   └── notes.json
+│   │
+│   ├── layouts/
+│   │   └── MainLayout.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Notes.jsx
+│   │   ├── Favourites.jsx
+│   │   └── NotFound.jsx
+│   │
+│   └── routes/
+│       └── AppRouter.jsx
+│
+└── package.json
+```
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/HadiyaYounus/BrainVault.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd BrainVault
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Application runs on:
+
+```text
+http://localhost:5173/
+```
+
+## 🎯 Future Improvements
+
+* Add user authentication
+* Connect with backend API
+* Add note creation and editing
+* Add advanced search and filters
+* Add user dashboard
+
+## 👩‍💻 Author
+
+**Hadiya Younus**
+
+Built with ❤️ using React and Tailwind CSS.
